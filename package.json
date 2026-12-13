@@ -1,0 +1,37 @@
+{
+  "name": "context-bridge-core",
+  "version": "0.1.0",
+  "description": "Vendor-independent, cryptographically signed local context synchronization and human-governed handoff protocol across AI assistants.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "KKEEY",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "bin": {
+    "context-bridge": "./dist/src/cli/context-bridge.js"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test tests/protocol-core.test.ts tests/governance-proposals.test.ts tests/handoff-audit.test.ts tests/cli-mcp-demo.test.ts",
+    "demo": "node --import tsx examples/two-assistants-handoff/run-demo.ts",
+    "cli": "node --import tsx src/cli/context-bridge.ts"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2"
+  }
+}

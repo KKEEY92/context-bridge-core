@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "destination_folder_id": "synthetic-local-transport-root",
+  "genesis_release_sha256": null,
+  "legacy_manifest_sha256": [],
+  "keys": [
+    {
+      "key_id": "maintainer-ed25519-example",
+      "issuer": "synthetic-maintainer",
+      "public_key_pem": "-----BEGIN PUBLIC KEY-----\nREPLACE_WITH_REAL_ED25519_SPKI_PUBLIC_KEY\n-----END PUBLIC KEY-----",
+      "fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "active"
+    }
+  ],
+  "human_grants": [],
+  "consumers": [
+    {
+      "consumer_id": "assistant-a",
+      "enabled": true,
+      "scopes": ["architecture"],
+      "document_ids": ["meridian-cli.project-status"]
+    },
+    {
+      "consumer_id": "assistant-b",
+      "enabled": true,
+      "scopes": ["architecture", "release"],
+      "document_ids": ["meridian-cli.project-status"]
+    }
+  ]
+}
